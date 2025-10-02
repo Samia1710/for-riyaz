@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Riyaz ❤</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+      font-family: 'Comic Sans MS', cursive;
+      text-align: center;
+      color: white;
+      overflow: hidden;
+    }
+    h1 {
+      font-size: 50px;
+      margin-top: 100px;
+      text-shadow: 2px 2px 8px #ff007f;
+      animation: glow 2s infinite alternate;
+    }
+    p {
+      font-size: 25px;
+      margin-top: 20px;
+    }
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #ff3399; }
+      to { text-shadow: 0 0 30px #ff99cc; }
+    }
+    .heart {
+      position: absolute;
+      font-size: 30px;
+      animation: fall 5s linear forwards;
+    }
+    @keyframes fall {
+      0% { top: -10%; }
+      100% { top: 110%; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Hi Riyaz 😍</h1>
+  <p>You are my forever love, from Samia 🤍💌</p>
+  <p>Always together, InshAllah 💕</p>
+
+  <script>
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.className = "heart";
+      heart.style.left = Math.random() * window.innerWidth + "px";
+      heart.style.top = "-20px";
+      heart.innerHTML = "💖";
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 5000);
+    }
+    setInterval(createHeart, 500);
+  </script>
+</body>
+</html>
